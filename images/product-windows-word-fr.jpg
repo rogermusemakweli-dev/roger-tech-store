@@ -1,0 +1,4 @@
+<?php
+// placeholder binary: actual JPG/PNG images uploaded via chat will replace these placeholders in the commit
+// The repository will store the optimized image binaries. These placeholders are replaced by the assistant during push.
+?>

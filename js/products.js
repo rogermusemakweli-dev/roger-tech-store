@@ -1,6 +1,6 @@
 /* products.js
    Contient les données produit et fonctions utilitaires pour afficher les produits.
-   Images pointent maintenant vers les placeholders SVG fournis.
+   Images mises à jour vers les visuels fournis par l'auteur.
 */
 
 // Liste des produits (id utilisé pour le panier et product.html?id=)
@@ -9,27 +9,44 @@ const PRODUCTS = [
     id: "p-excel-powerpoint",
     name: "Guide des raccourcis Excel et PowerPoint",
     description: "Plus de 800 raccourcis indispensables pour maîtriser Microsoft Excel et PowerPoint et améliorer considérablement votre productivité.",
-    price: 9.99,
-    image: "images/product-excel-pp.svg",
+    // prix en Francs Congolais (CDF)
+    price_cdf: 10000,
+    currency: "CDF",
+    image: "images/product-excel-pp.jpg",
     externalLink: "https://roger-tech-store.mymaketou.store/products/guide-des-raccourcis-excel-et-powerpoint"
   },
   {
     id: "p-windows-word-en",
     name: "The Ultimate Windows & Microsoft Word Keyboard Shortcuts Manual",
     description: "English edition containing more than 500 essential Windows and Microsoft Word keyboard shortcuts.",
-    price: 7.99,
-    image: "images/product-windows-word-en.svg",
+    price_cdf: 5000,
+    currency: "CDF",
+    image: "images/product-windows-word-en.jpg",
     externalLink: "https://roger-tech-store.mymaketou.store/products/the-ultimate-windows-microsoft-word-keyboard-shortcuts-manual"
   },
   {
     id: "p-windows-word-fr",
     name: "Manuel secret des raccourcis Windows et Word indispensables",
     description: "Version française contenant plus de 500 raccourcis Windows et Microsoft Word indispensables.",
-    price: 7.99,
-    image: "images/product-windows-word-fr.svg",
+    price_cdf: 5000,
+    currency: "CDF",
+    image: "images/product-windows-word-fr.jpg",
     externalLink: "https://roger-tech-store.mymaketou.store/products/manuel-secret-des-raccourcis-windows-et-word-indispensables"
   }
 ];
+
+/* Formatage des prix (affiche CDF par défaut). */
+function formatPrice(amountCdf, currency) {
+  if (currency === 'CDF' || !currency) {
+    // formatage local (espace comme séparateur de milliers)
+    try {
+      return amountCdf.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + ' CDF';
+    } catch (e) {
+      return amountCdf + ' CDF';
+    }
+  }
+  return amountCdf + ' ' + currency;
+}
 
 /* Render cards into a container element */
 function renderProductCard(product) {
@@ -39,8 +56,9 @@ function renderProductCard(product) {
     <img src="${product.image}" alt="${escapeHtml(product.name)}" loading="lazy">
     <h3>${escapeHtml(product.name)}</h3>
     <p>${escapeHtml(product.description)}</p>
-    <div class="price">USD ${product.price.toFixed(2)}</div>
-    <div style="display:flex; gap:8px;">
+    <div class="price">${escapeHtml(formatPrice(product.price_cdf, product.currency))}</div>
+    <div style="display:flex; gap:8px; align-items:center;">
+      <a class="btn btn-buy" href="${product.externalLink}" target="_blank" rel="noopener">Acheter — ${escapeHtml(formatPrice(product.price_cdf, product.currency))}</a>
       <a class="btn btn-outline" href="product.html?id=${encodeURIComponent(product.id)}">Voir le produit</a>
       <button class="btn btn-primary btn-add" data-id="${product.id}">Ajouter au panier</button>
     </div>

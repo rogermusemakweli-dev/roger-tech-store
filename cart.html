@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Panier — Roger Tech Store</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="nav-fixed">
+    <nav class="navbar container">
+      <div class="brand">
+        <a href="index.html" class="logo">Roger Tech Store</a>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="products.html">Produits</a>
+        <a href="about.html">À propos</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <form id="searchFormCart" class="search-form" role="search" action="products.html">
+          <input id="searchInputCart" name="q" type="search" placeholder="Rechercher des produits..." aria-label="Recherche">
+        </form>
+        <a href="cart.html" class="cart-icon" title="Panier">
+          <span class="cart-count" id="cartCountCart">0</span>🛒
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <h1>Votre panier</h1>
+    <div id="cartContainer" class="cart-container"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Roger Tech Store</strong>
+        <p>Apprends quelque chose de nouveau chaque jour !</p>
+        <p>© 2026 Roger Tech Store</p>
+      </div>
+      <div>
+        <h4>Liens</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="products.html">Produits</a></li>
+          <li><a href="about.html">À propos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Email: <a href="mailto:rogersmusemakweli04@gmail.com">rogersmusemakweli04@gmail.com</a></p>
+        <p>WhatsApp: <a href="https://wa.me/243991079355" target="_blank">+243 991 079 355</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Roger Tech Store — Apprends quelque chose de nouveau chaque jour !</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav-fixed">
+    <nav class="navbar container">
+      <div class="brand">
+        <a href="index.html" class="logo">Roger Tech Store</a>
+      </div>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Accueil</a>
+        <a href="products.html">Produits</a>
+        <a href="about.html">À propos</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <form id="searchForm" class="search-form" role="search" action="products.html">
+          <input id="searchInput" name="q" type="search" placeholder="Rechercher des produits..." aria-label="Recherche">
+        </form>
+        <a href="cart.html" class="cart-icon" title="Panier">
+          <span class="cart-count" id="cartCount">0</span>🛒
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="ouvrir menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="hero-content container">
+        <h1>Roger Tech Store</h1>
+        <p class="subtitle">Apprends quelque chose de nouveau chaque jour !</p>
+        <p class="lead">
+          Découvrez des guides numériques professionnels pour améliorer votre maîtrise de Windows, Microsoft Office, l'informatique et votre productivité.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="products.html">Découvrir les produits</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Produits populaires -->
+    <section class="section container">
+      <h2>Produits populaires</h2>
+      <div id="featuredProducts" class="product-grid"></div>
+    </section>
+
+    <!-- Pourquoi choisir -->
+    <section class="section container why-section">
+      <h2>Pourquoi choisir Roger Tech Store</h2>
+      <div class="cards-grid">
+        <div class="card small">
+          <h3>Produits numériques professionnels</h3>
+          <p>Guides soignés et ciblés pour monter en compétence rapidement.</p>
+        </div>
+        <div class="card small">
+          <h3>Paiement sécurisé</h3>
+          <p>Intégrations de paiement fiables (liens externes vers pages produits).</p>
+        </div>
+        <div class="card small">
+          <h3>Téléchargement immédiat</h3>
+          <p>Accès direct après achat.</p>
+        </div>
+        <div class="card small">
+          <h3>Assistance via WhatsApp</h3>
+          <p>Réponse rapide pour aider nos clients.</p>
+        </div>
+        <div class="card small">
+          <h3>Contenu mis à jour</h3>
+          <p>Mises à jour régulières des guides.</p>
+        </div>
+        <div class="card small">
+          <h3>Français & Anglais</h3>
+          <p>Produits disponibles dans les deux langues.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Roger Tech Store</strong>
+        <p>Apprends quelque chose de nouveau chaque jour !</p>
+        <p>© 2026 Roger Tech Store</p>
+      </div>
+      <div>
+        <h4>Liens</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="products.html">Produits</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Politique de confidentialité</a></li>
+          <li><a href="terms.html">Conditions d'utilisation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Email: <a href="mailto:rogersmusemakweli04@gmail.com">rogersmusemakweli04@gmail.com</a></p>
+        <p>WhatsApp: <a href="https://wa.me/243991079355" target="_blank">+243 991 079 355</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

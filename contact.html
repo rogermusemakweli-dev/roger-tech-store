@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Roger Tech Store</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="nav-fixed">
+    <nav class="navbar container">
+      <div class="brand">
+        <a href="index.html" class="logo">Roger Tech Store</a>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="products.html">Produits</a>
+        <a href="about.html">À propos</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-icon">🛒</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <h1>Contact</h1>
+    <p>Pour toute question :</p>
+    <ul>
+      <li>Email : <a href="mailto:rogersmusemakweli04@gmail.com">rogersmusemakweli04@gmail.com</a></li>
+      <li>WhatsApp : <a href="https://wa.me/243991079355" target="_blank">+243 991 079 355</a></li>
+      <li>Réseaux : Roger Astuces PC</li>
+    </ul>
+
+    <form id="contactForm" class="contact-form" onsubmit="event.preventDefault(); alert('Merci — message envoyé (simulé).');">
+      <label>Nom</label>
+      <input type="text" name="name" required>
+      <label>Email</label>
+      <input type="email" name="email" required>
+      <label>Message</label>
+      <textarea name="message" rows="5" required></textarea>
+      <button class="btn btn-primary" type="submit">Envoyer</button>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Roger Tech Store</strong>
+        <p>Apprends quelque chose de nouveau chaque jour !</p>
+        <p>© 2026 Roger Tech Store</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
